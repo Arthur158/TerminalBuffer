@@ -90,7 +90,9 @@ public class TerminalBuffer {
         for (int i = 0; i < row; i++) {
             screen[i] = screen[i + 1];
         }
-        overwriteLineAtRow(row, newLine);
+        // clear the row first so insertTextAtPosition starts fresh
+        overwriteLineAtRow(row, "");
+        insertTextAtPosition(row, 0, newLine);
     }
 
     public String getPartAsString(int row, int start, int end) {
@@ -105,17 +107,15 @@ public class TerminalBuffer {
         String rhs = getPartAsString(row, column, width);
         String newLine = lhs + text + rhs;
 
-        // overwrite current line
         String firstChunk = newLine.length() > width ? newLine.substring(0, width) : newLine;
         newLine = newLine.length() > width ? newLine.substring(width) : "";
         overwriteLineAtRow(row, firstChunk);
 
-        // wrapping mechanism
         int currentRow = row + 1;
         while (!newLine.isEmpty() && currentRow < height) {
             String chunk = newLine.length() > width ? newLine.substring(0, width) : newLine;
             newLine = newLine.length() > width ? newLine.substring(width) : "";
-            insertLine(currentRow, chunk);
+            overwriteLineAtRow(currentRow, chunk);
             currentRow++;
         }
     }
@@ -178,6 +178,7 @@ public class TerminalBuffer {
     }
 
     public String getScreenAndScrollBackAsString() {
+        if (scrollableBuffer.isEmpty())return getScreenAsString();
         String[] lines = new String[scrollableBuffer.size()];
         int i = 0;
         for (Cell[] line : (ArrayDeque<Cell[]>) scrollableBuffer) {
@@ -186,5 +187,31 @@ public class TerminalBuffer {
                 .collect(Collectors.joining());
         }
         return String.join("\n", lines) + "\n" + getScreenAsString();
+    }
+
+    public void resize(int newWidth, int newHeight) {
+        String combined = getScreenAndScrollBackAsString();
+
+        this.width = newWidth;
+        this.height = newHeight;
+        this.screen = new Cell[newHeight][newWidth];
+        for (int r = 0; r < newHeight; r++) {
+            for (int c = 0; c < newWidth; c++) {
+                screen[r][c] = new Cell();
+            }
+        }
+        this.scrollableBuffer = new ArrayDeque<>();
+        this.cursor = new int[]{0, 0};
+
+        String[] allLines = combined.split("\n", -1);
+        int lastNonBlank = allLines.length - 1;
+        while (lastNonBlank > 0 && allLines[lastNonBlank].isBlank()) lastNonBlank--;
+
+        for (int i = lastNonBlank; i >= 0; i--) {
+            System.arraycopy(screen, 0, screen, 1, newHeight - 1);
+            screen[0] = new Cell[newWidth];
+            for (int c = 0; c < newWidth; c++) screen[0][c] = new Cell();
+            insertTextAtPosition(0, 0, allLines[i].trim());
+        }
     }
 }

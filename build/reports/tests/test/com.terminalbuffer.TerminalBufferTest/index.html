@@ -41,7 +41,7 @@
 <tr>
 <td>
 <div class="infoBox">
-<div class="counter">41</div>
+<div class="counter">51</div>
 <p>tests</p>
 </div>
 </td>
@@ -59,7 +59,7 @@
 </td>
 <td>
 <div class="infoBox duration">
-<div class="counter">0.029s</div>
+<div class="counter">0.030s</div>
 <p>duration</p>
 </div>
 </td>
@@ -89,8 +89,8 @@
 </tr>
 </thead>
 <tr>
-<td class="success">addAndRemoveCellStyleFlag()</td>
-<td class="path" hidden="">addAndRemoveCellStyleFlag()</td>
+<td class="success">clearScreen_blanksEveryRow()</td>
+<td class="path" hidden="">clearScreen_blanksEveryRow()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -98,8 +98,71 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">allCellsInitialized()</td>
-<td class="path" hidden="">allCellsInitialized()</td>
+<td class="success">clearScreen_leavesScrollbackIntact()</td>
+<td class="path" hidden="">clearScreen_leavesScrollbackIntact()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">clearScreenAndRollBack_blanksScreen()</td>
+<td class="path" hidden="">clearScreenAndRollBack_blanksScreen()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">clearScreenAndRollBack_emptiesScrollback()</td>
+<td class="path" hidden="">clearScreenAndRollBack_emptiesScrollback()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">cursor_clampedAtBottomEdge()</td>
+<td class="path" hidden="">cursor_clampedAtBottomEdge()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">cursor_clampedAtLeftEdge()</td>
+<td class="path" hidden="">cursor_clampedAtLeftEdge()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">cursor_clampedAtRightEdge()</td>
+<td class="path" hidden="">cursor_clampedAtRightEdge()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">cursor_clampedAtTopEdge()</td>
+<td class="path" hidden="">cursor_clampedAtTopEdge()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">cursor_movesDownByAmount()</td>
+<td class="path" hidden="">cursor_movesDownByAmount()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -107,44 +170,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">clearScreen_blanksAllRows()</td>
-<td class="path" hidden="">clearScreen_blanksAllRows()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">clearScreen_doesNotClearScrollback()</td>
-<td class="path" hidden="">clearScreen_doesNotClearScrollback()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">clearScreenAndRollBack_clearsScreen()</td>
-<td class="path" hidden="">clearScreenAndRollBack_clearsScreen()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">clearScreenAndRollBack_clearsScrollback()</td>
-<td class="path" hidden="">clearScreenAndRollBack_clearsScrollback()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">cursorClampsAtBottomEdge()</td>
-<td class="path" hidden="">cursorClampsAtBottomEdge()</td>
+<td class="success">cursor_movesLeftByAmount()</td>
+<td class="path" hidden="">cursor_movesLeftByAmount()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -152,8 +179,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorClampsAtLeftEdge()</td>
-<td class="path" hidden="">cursorClampsAtLeftEdge()</td>
+<td class="success">cursor_movesMultipleStepsAtOnce()</td>
+<td class="path" hidden="">cursor_movesMultipleStepsAtOnce()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -161,8 +188,17 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorClampsAtRightEdge()</td>
-<td class="path" hidden="">cursorClampsAtRightEdge()</td>
+<td class="success">cursor_movesRightByAmount()</td>
+<td class="path" hidden="">cursor_movesRightByAmount()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">cursor_movesUpByAmount()</td>
+<td class="path" hidden="">cursor_movesUpByAmount()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -170,8 +206,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorClampsAtTopEdge()</td>
-<td class="path" hidden="">cursorClampsAtTopEdge()</td>
+<td class="success">getLineAsString_freshLineIsBlank()</td>
+<td class="path" hidden="">getLineAsString_freshLineIsBlank()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -179,8 +215,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorMovesDown()</td>
-<td class="path" hidden="">cursorMovesDown()</td>
+<td class="success">getLineAsString_returnsWrittenCharacters()</td>
+<td class="path" hidden="">getLineAsString_returnsWrittenCharacters()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -188,26 +224,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorMovesLeft()</td>
-<td class="path" hidden="">cursorMovesLeft()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">cursorMovesMultipleSteps()</td>
-<td class="path" hidden="">cursorMovesMultipleSteps()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">cursorMovesRight()</td>
-<td class="path" hidden="">cursorMovesRight()</td>
+<td class="success">getPartAsString_returnsOnlyRequestedColumnRange()</td>
+<td class="path" hidden="">getPartAsString_returnsOnlyRequestedColumnRange()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -215,8 +233,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorMovesUp()</td>
-<td class="path" hidden="">cursorMovesUp()</td>
+<td class="success">getScreenAndScrollBackAsString_includesScrolledOffLines()</td>
+<td class="path" hidden="">getScreenAndScrollBackAsString_includesScrolledOffLines()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -224,8 +242,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">cursorStartsAtOrigin()</td>
-<td class="path" hidden="">cursorStartsAtOrigin()</td>
+<td class="success">getScreenAndScrollBackAsString_scrollbackAppearsBeforeScreen()</td>
+<td class="path" hidden="">getScreenAndScrollBackAsString_scrollbackAppearsBeforeScreen()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -233,35 +251,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">getLineAsString_blankLineIsAllSpacesOrEmpty()</td>
-<td class="path" hidden="">getLineAsString_blankLineIsAllSpacesOrEmpty()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">getLineAsString_returnsCorrectContent()</td>
-<td class="path" hidden="">getLineAsString_returnsCorrectContent()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">getPartAsString_returnsSubrange()</td>
-<td class="path" hidden="">getPartAsString_returnsSubrange()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">getScreenAndScrollBackAsString_containsScrollbackContent()</td>
-<td class="path" hidden="">getScreenAndScrollBackAsString_containsScrollbackContent()</td>
+<td class="success">getScreenAsString_containsNewlinesBetweenRows()</td>
+<td class="path" hidden="">getScreenAsString_containsNewlinesBetweenRows()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -269,8 +260,82 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">getScreenAndScrollBackAsString_scrollbackBeforeScreen()</td>
-<td class="path" hidden="">getScreenAndScrollBackAsString_scrollbackBeforeScreen()</td>
+<td class="success">getScreenAsString_includesWrittenContent()</td>
+<td class="path" hidden="">getScreenAsString_includesWrittenContent()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertEmptyLineAtBottom_lastRowBecomesBlank()</td>
+<td class="path" hidden="">insertEmptyLineAtBottom_lastRowBecomesBlank()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertLine_displacesPreviousTopLineIntoScrollback()</td>
+<td class="path" hidden="">insertLine_displacesPreviousTopLineIntoScrollback()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertLine_newContentAppearsAtTargetRow()</td>
+<td class="path" hidden="">insertLine_newContentAppearsAtTargetRow()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertLine_scrollbackNeverExceedsMaxSize()</td>
+<td class="path" hidden="">insertLine_scrollbackNeverExceedsMaxSize()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertText_insertsAtCursorColumn()</td>
+<td class="path" hidden="">insertText_insertsAtCursorColumn()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertText_midLineOverflow_wrapsToNextRow()</td>
+<td class="path" hidden="">insertText_midLineOverflow_wrapsToNextRow()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.001s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertText_wrappedContent_preservesCharacterOrder()</td>
+<td class="path" hidden="">insertText_wrappedContent_preservesCharacterOrder()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">
+<a href="insertText_wrapsAcrossMultipleRows().html">insertText_wrapsAcrossMultipleRows()</a>
+</td>
+<td class="path" hidden="">insertText_wrapsAcrossMultipleRows()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -278,8 +343,17 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">getScreenAsString_containsWrittenContent()</td>
-<td class="path" hidden="">getScreenAsString_containsWrittenContent()</td>
+<td class="success">insertText_wrapsOntoNextRowWhenLineIsFull()</td>
+<td class="path" hidden="">insertText_wrapsOntoNextRowWhenLineIsFull()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.003s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">insertTextAtPosition_atColumnZeroPrependsText()</td>
+<td class="path" hidden="">insertTextAtPosition_atColumnZeroPrependsText()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -287,8 +361,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">getScreenAsString_hasCorrectLineCount()</td>
-<td class="path" hidden="">getScreenAsString_hasCorrectLineCount()</td>
+<td class="success">insertTextAtPosition_splitsLineAroundInsertionPoint()</td>
+<td class="path" hidden="">insertTextAtPosition_splitsLineAroundInsertionPoint()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -296,8 +370,8 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">gridIsCorrectSize()</td>
-<td class="path" hidden="">gridIsCorrectSize()</td>
+<td class="success">newBuffer_allCellsInitialisedAndEmpty()</td>
+<td class="path" hidden="">newBuffer_allCellsInitialisedAndEmpty()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -305,8 +379,17 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">insertEmptyLineEndOfScreen_bottomLineIsBlank()</td>
-<td class="path" hidden="">insertEmptyLineEndOfScreen_bottomLineIsBlank()</td>
+<td class="success">newBuffer_cursorStartsAtOrigin()</td>
+<td class="path" hidden="">newBuffer_cursorStartsAtOrigin()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.001s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">newBuffer_hasCorrectDimensions()</td>
+<td class="path" hidden="">newBuffer_hasCorrectDimensions()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -314,8 +397,26 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">insertLine_pushesTopLineToScrollback()</td>
-<td class="path" hidden="">insertLine_pushesTopLineToScrollback()</td>
+<td class="success">overwriteLine_writesToCursorRow()</td>
+<td class="path" hidden="">overwriteLine_writesToCursorRow()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">overwriteLineAtRow_clearsTrailingCells()</td>
+<td class="path" hidden="">overwriteLineAtRow_clearsTrailingCells()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">overwriteLineAtRow_emptyStringClearsEntireLine()</td>
+<td class="path" hidden="">overwriteLineAtRow_emptyStringClearsEntireLine()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -323,118 +424,37 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">insertLine_putsContentAtRow()</td>
-<td class="path" hidden="">insertLine_putsContentAtRow()</td>
+<td class="success">overwriteLineAtRow_silentlyIgnoresOutOfBoundsRow()</td>
+<td class="path" hidden="">overwriteLineAtRow_silentlyIgnoresOutOfBoundsRow()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
-<td>0.001s</td>
+<td>0s</td>
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">insertLine_scrollbackRespectsMaxSize()</td>
-<td class="path" hidden="">insertLine_scrollbackRespectsMaxSize()</td>
+<td class="success">overwriteLineAtRow_writesEachCharToCell()</td>
+<td class="path" hidden="">overwriteLineAtRow_writesEachCharToCell()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
-<td>0.001s</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">overwriteLineWithChar_fillsEntireRowWithCharacter()</td>
+<td class="path" hidden="">overwriteLineWithChar_fillsEntireRowWithCharacter()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
 <td class="success">100%</td>
 </tr>
 <tr>
 <td class="success">
-<a href="insertText_usesCursorPosition().html">insertText_usesCursorPosition()</a>
+<a href="resize_narrower_wrapsLongLines().html">resize_narrower_wrapsLongLines()</a>
 </td>
-<td class="path" hidden="">insertText_usesCursorPosition()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0.003s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">insertTextAtPosition_atStartOfLine()</td>
-<td class="path" hidden="">insertTextAtPosition_atStartOfLine()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">insertTextAtPosition_insertsInMiddleOfLine()</td>
-<td class="path" hidden="">insertTextAtPosition_insertsInMiddleOfLine()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0.003s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">multipleStyleFlags()</td>
-<td class="path" hidden="">multipleStyleFlags()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">overwriteLine_usesCursorRow()</td>
-<td class="path" hidden="">overwriteLine_usesCursorRow()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">overwriteLineAtRow_clearsRemainingCells()</td>
-<td class="path" hidden="">overwriteLineAtRow_clearsRemainingCells()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">overwriteLineAtRow_emptyStringClearsLine()</td>
-<td class="path" hidden="">overwriteLineAtRow_emptyStringClearsLine()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">overwriteLineAtRow_outOfBoundsDoesNotThrow()</td>
-<td class="path" hidden="">overwriteLineAtRow_outOfBoundsDoesNotThrow()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">overwriteLineAtRow_writesChars()</td>
-<td class="path" hidden="">overwriteLineAtRow_writesChars()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">overwriteLineWithChar_fillsEntireLine()</td>
-<td class="path" hidden="">overwriteLineWithChar_fillsEntireLine()</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0s</td>
-<td class="success">100%</td>
-</tr>
-<tr>
-<td class="success">removingNonExistentStyleFlagDoesNotThrow()</td>
-<td class="path" hidden="">removingNonExistentStyleFlagDoesNotThrow()</td>
+<td class="path" hidden="">resize_narrower_wrapsLongLines()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -442,8 +462,17 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">setCellBackgroundColor()</td>
-<td class="path" hidden="">setCellBackgroundColor()</td>
+<td class="success">resize_preservesExistingScreenContent()</td>
+<td class="path" hidden="">resize_preservesExistingScreenContent()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.001s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">resize_preservesScrollbackContent()</td>
+<td class="path" hidden="">resize_preservesScrollbackContent()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -451,8 +480,73 @@
 <td class="success">100%</td>
 </tr>
 <tr>
-<td class="success">setCellForegroundColor()</td>
-<td class="path" hidden="">setCellForegroundColor()</td>
+<td class="success">resize_resetsCursorToOrigin()</td>
+<td class="path" hidden="">resize_resetsCursorToOrigin()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">
+<a href="resize_toSameDimensions_preservesContent().html">resize_toSameDimensions_preservesContent()</a>
+</td>
+<td class="path" hidden="">resize_toSameDimensions_preservesContent()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.001s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">resize_updatesScreenDimensions()</td>
+<td class="path" hidden="">resize_updatesScreenDimensions()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">setCellBackgroundColor_persistsOnCell()</td>
+<td class="path" hidden="">setCellBackgroundColor_persistsOnCell()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.001s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">setCellForegroundColor_persistsOnCell()</td>
+<td class="path" hidden="">setCellForegroundColor_persistsOnCell()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">styleFlag_canBeAddedAndRemoved()</td>
+<td class="path" hidden="">styleFlag_canBeAddedAndRemoved()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">styleFlag_removingAbsentFlagDoesNotThrow()</td>
+<td class="path" hidden="">styleFlag_removingAbsentFlagDoesNotThrow()</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0.001s</td>
+<td class="success">100%</td>
+</tr>
+<tr>
+<td class="success">styleFlags_multipleCanCoexist()</td>
+<td class="path" hidden="">styleFlags_multipleCanCoexist()</td>
 <td>1</td>
 <td>0</td>
 <td>0</td>
@@ -472,7 +566,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.4.0</a> at Mar 9, 2026, 11:28:00 AM</p>
+<a href="https://www.gradle.org">Gradle 9.4.0</a> at Mar 9, 2026, 12:07:51 PM</p>
 </div>
 </div>
 </body>

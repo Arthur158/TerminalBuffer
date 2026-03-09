@@ -6,8 +6,9 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class CellTest {
 
+    /** A default cell has no character, default colors, and no style flags */
     @Test
-    void defaultCellIsEmpty() {
+    void defaultCell_isEmptyWithNoStylesOrColors() {
         Cell cell = new Cell();
         assertNull(cell.ch);
         assertEquals(0, cell.foregroundColor);
@@ -15,8 +16,9 @@ class CellTest {
         assertTrue(cell.styleFlags.isEmpty());
     }
 
+    /** Constructor arguments are stored and retrievable on the cell */
     @Test
-    void cellStoresConstructorValues() {
+    void constructor_storesAllProvidedValues() {
         var flags = new HashSet<String>();
         flags.add("bold");
         Cell cell = new Cell('A', 3, 7, flags);
@@ -26,46 +28,52 @@ class CellTest {
         assertTrue(cell.styleFlags.contains("bold"));
     }
 
+    /** The cell must copy the flags set so external mutations do not affect it */
     @Test
-    void constructorCopiesFlags() {
+    void constructor_defensivelyCopiesStyleFlags() {
         var flags = new HashSet<String>();
         flags.add("bold");
         Cell cell = new Cell('A', 0, 0, flags);
-        flags.add("italic"); // mutate original
-        assertFalse(cell.styleFlags.contains("italic")); // cell unaffected
+        flags.add("italic");
+        assertFalse(cell.styleFlags.contains("italic"));
     }
 
+    /** setForegroundColor replaces the stored foreground color */
     @Test
-    void setForegroundColor() {
+    void setForegroundColor_updatesStoredColor() {
         Cell cell = new Cell();
         cell.setForegroundColor(5);
         assertEquals(5, cell.foregroundColor);
     }
 
+    /** setBackgroundColor replaces the stored background color */
     @Test
-    void setBackgroundColor() {
+    void setBackgroundColor_updatesStoredColor() {
         Cell cell = new Cell();
         cell.setBackgroundColor(12);
         assertEquals(12, cell.backgroundColor);
     }
 
+    /** addStyleFlag makes the flag queryable on the cell */
     @Test
-    void addStyleFlag() {
+    void addStyleFlag_makesflagPresent() {
         Cell cell = new Cell();
         cell.addStyleFlag("underline");
         assertTrue(cell.styleFlags.contains("underline"));
     }
 
+    /** removeStyleFlag makes a previously added flag absent */
     @Test
-    void removeStyleFlag() {
+    void removeStyleFlag_makesFlagAbsent() {
         Cell cell = new Cell();
         cell.addStyleFlag("bold");
         cell.removeStyleFlag("bold");
         assertFalse(cell.styleFlags.contains("bold"));
     }
 
+    /** Removing a flag that was never added must not throw */
     @Test
-    void removeNonExistentFlagDoesNotThrow() {
+    void removeStyleFlag_absentFlagDoesNotThrow() {
         Cell cell = new Cell();
         assertDoesNotThrow(() -> cell.removeStyleFlag("italic"));
     }
