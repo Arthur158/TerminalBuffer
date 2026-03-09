@@ -82,23 +82,27 @@ public class TerminalBuffer {
         cursor[1] = Math.min(chars.length, width - 1);
     }
 
-
     public void insertLine(int row, String newLine) {
         scrollableBuffer.offer(screen[0]);
-        for (int i = row - 1; i >= 0; i--) {
+        while (scrollableBuffer.size() > scrollableMaxSize) {
+            ((ArrayDeque<Cell[]>) scrollableBuffer).poll();
+        }
+        for (int i = 0; i < row; i++) {
             screen[i] = screen[i + 1];
         }
         overwriteLineAtRow(row, newLine);
     }
 
+    public String getPartAsString(int row, int start, int end) {
+        return Arrays.stream(Arrays.copyOfRange(screen[row], start, end))
+            .map(cell -> cell.ch == null ? "" : String.valueOf(cell.ch))
+            .collect(Collectors.joining());
+    }
+
+
     public void insertTextAtPosition(int row, int column, String text) {
-        // makes the full text of that line
-        String lhs = Arrays.stream(Arrays.copyOfRange(screen[row], 0, column))
-            .map(cell -> cell.ch == null ? "" : String.valueOf(cell.ch))
-            .collect(Collectors.joining());
-        String rhs = Arrays.stream(Arrays.copyOfRange(screen[row], column + 1, width))
-            .map(cell -> cell.ch == null ? "" : String.valueOf(cell.ch))
-            .collect(Collectors.joining());
+        String lhs = getPartAsString(row, 0, column);
+        String rhs = getPartAsString(row, column, width);
         String newLine = lhs + text + rhs;
 
         // overwrite current line
@@ -113,6 +117,20 @@ public class TerminalBuffer {
             newLine = newLine.length() > width ? newLine.substring(width) : "";
             insertLine(currentRow, chunk);
             currentRow++;
+        }
+    }
+
+    public void deleteLineAtRow(int row) {
+        if (scrollableBuffer.isEmpty()) {
+            for (int i = row; i < height - 1; i++) {
+                screen[i] = screen[i + 1];
+            }
+            overwriteLineAtRow(height - 1, "");
+        } else {
+            for (int i = row; i > 0; i--) {
+                screen[i] = screen[i - 1];
+            }
+            screen[0] = scrollableBuffer.remove();
         }
     }
 
@@ -141,8 +159,32 @@ public class TerminalBuffer {
     }
 
     public void clearScreenAndRollBack() {
-
+        clearScreen();
+        for (int i = 0; i < height; i++) {
+            deleteLineAtRow(i);
+        }
     }
-    
-        
+
+    public String getLineAsString(int row) {
+        return getPartAsString(row, 0, width);
+    }
+
+    public String getScreenAsString() {
+        String[] lines = new String[height];
+        for (int i = 0; i < height; i++) {
+            lines[i] = getLineAsString(i);
+        }
+        return String.join("\n", lines);
+    }
+
+    public String getScreenAndScrollBackAsString() {
+        String[] lines = new String[scrollableBuffer.size()];
+        int i = 0;
+        for (Cell[] line : (ArrayDeque<Cell[]>) scrollableBuffer) {
+            lines[i++] = Arrays.stream(line)
+                .map(cell -> cell.ch == null ? "" : String.valueOf(cell.ch))
+                .collect(Collectors.joining());
+        }
+        return String.join("\n", lines) + "\n" + getScreenAsString();
+    }
 }

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.terminalbuffer.CellTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-03-09T10:28:00.726Z" hostname="fedora" time="0.016">
+  <properties/>
+  <testcase name="removeNonExistentFlagDoesNotThrow()" classname="com.terminalbuffer.CellTest" time="0.006"/>
+  <testcase name="removeStyleFlag()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="setForegroundColor()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="addStyleFlag()" classname="com.terminalbuffer.CellTest" time="0.001"/>
+  <testcase name="setBackgroundColor()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="cellStoresConstructorValues()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="constructorCopiesFlags()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="defaultCellIsEmpty()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
