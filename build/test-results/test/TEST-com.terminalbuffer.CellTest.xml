@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.terminalbuffer.CellTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-03-09T11:07:51.465Z" hostname="fedora" time="0.015">
+<testsuite name="com.terminalbuffer.CellTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-03-09T11:22:02.853Z" hostname="fedora" time="0.017">
   <properties/>
-  <testcase name="defaultCell_isEmptyWithNoStylesOrColors()" classname="com.terminalbuffer.CellTest" time="0.005"/>
-  <testcase name="constructor_defensivelyCopiesStyleFlags()" classname="com.terminalbuffer.CellTest" time="0.0"/>
-  <testcase name="setBackgroundColor_updatesStoredColor()" classname="com.terminalbuffer.CellTest" time="0.001"/>
+  <testcase name="defaultCell_isEmptyWithNoStylesOrColors()" classname="com.terminalbuffer.CellTest" time="0.006"/>
+  <testcase name="constructor_defensivelyCopiesStyleFlags()" classname="com.terminalbuffer.CellTest" time="0.001"/>
+  <testcase name="setBackgroundColor_updatesStoredColor()" classname="com.terminalbuffer.CellTest" time="0.0"/>
   <testcase name="addStyleFlag_makesflagPresent()" classname="com.terminalbuffer.CellTest" time="0.0"/>
-  <testcase name="removeStyleFlag_absentFlagDoesNotThrow()" classname="com.terminalbuffer.CellTest" time="0.001"/>
-  <testcase name="removeStyleFlag_makesFlagAbsent()" classname="com.terminalbuffer.CellTest" time="0.0"/>
-  <testcase name="setForegroundColor_updatesStoredColor()" classname="com.terminalbuffer.CellTest" time="0.001"/>
-  <testcase name="constructor_storesAllProvidedValues()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="removeStyleFlag_absentFlagDoesNotThrow()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="removeStyleFlag_makesFlagAbsent()" classname="com.terminalbuffer.CellTest" time="0.001"/>
+  <testcase name="setForegroundColor_updatesStoredColor()" classname="com.terminalbuffer.CellTest" time="0.0"/>
+  <testcase name="constructor_storesAllProvidedValues()" classname="com.terminalbuffer.CellTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

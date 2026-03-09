@@ -125,15 +125,15 @@ public class TerminalBuffer {
             for (int i = row; i < height - 1; i++) {
                 screen[i] = screen[i + 1];
             }
-            overwriteLineAtRow(height - 1, "");
+            screen[height - 1] = new Cell[width];
+            for (int c = 0; c < width; c++) screen[height - 1][c] = new Cell();
         } else {
             for (int i = row; i > 0; i--) {
                 screen[i] = screen[i - 1];
             }
-            screen[0] = scrollableBuffer.remove();
+            screen[0] = ((ArrayDeque<Cell[]>) scrollableBuffer).pollLast();
         }
     }
-
 
     // Actual functions to be used:
     public void overwriteLine(String newLine) {
@@ -160,8 +160,8 @@ public class TerminalBuffer {
 
     public void clearScreenAndRollBack() {
         clearScreen();
-        for (int i = 0; i < height; i++) {
-            deleteLineAtRow(i);
+        for (int i = 0; i < height && !scrollableBuffer.isEmpty(); i++) {
+            screen[i] = ((ArrayDeque<Cell[]>) scrollableBuffer).pollLast();
         }
     }
 

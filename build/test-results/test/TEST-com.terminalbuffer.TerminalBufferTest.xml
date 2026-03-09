@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.terminalbuffer.TerminalBufferTest" tests="51" skipped="0" failures="0" errors="0" timestamp="2026-03-09T11:07:51.481Z" hostname="fedora" time="0.03">
+<testsuite name="com.terminalbuffer.TerminalBufferTest" tests="51" skipped="0" failures="0" errors="0" timestamp="2026-03-09T11:22:02.871Z" hostname="fedora" time="0.03">
   <properties/>
   <testcase name="cursor_movesLeftByAmount()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="setCellBackgroundColor_persistsOnCell()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
+  <testcase name="setCellBackgroundColor_persistsOnCell()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="overwriteLineAtRow_silentlyIgnoresOutOfBoundsRow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="insertText_wrapsOntoNextRowWhenLineIsFull()" classname="com.terminalbuffer.TerminalBufferTest" time="0.003"/>
-  <testcase name="setCellForegroundColor_persistsOnCell()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="clearScreen_blanksEveryRow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="cursor_movesMultipleStepsAtOnce()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="setCellForegroundColor_persistsOnCell()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
+  <testcase name="clearScreen_blanksEveryRow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="cursor_movesMultipleStepsAtOnce()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="getScreenAndScrollBackAsString_includesScrolledOffLines()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="insertText_wrapsAcrossMultipleRows()" classname="com.terminalbuffer.TerminalBufferTest" time="0.002"/>
+  <testcase name="insertText_wrapsAcrossMultipleRows()" classname="com.terminalbuffer.TerminalBufferTest" time="0.003"/>
   <testcase name="getScreenAsString_containsNewlinesBetweenRows()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="cursor_clampedAtLeftEdge()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="cursor_clampedAtLeftEdge()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="getScreenAsString_includesWrittenContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="cursor_clampedAtBottomEdge()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="insertTextAtPosition_splitsLineAroundInsertionPoint()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
+  <testcase name="insertTextAtPosition_splitsLineAroundInsertionPoint()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="getLineAsString_freshLineIsBlank()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="overwriteLineWithChar_fillsEntireRowWithCharacter()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="cursor_movesDownByAmount()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="resize_preservesScrollbackContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="overwriteLineWithChar_fillsEntireRowWithCharacter()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
+  <testcase name="cursor_movesDownByAmount()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="resize_preservesScrollbackContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="overwriteLine_writesToCursorRow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="clearScreen_leavesScrollbackIntact()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="clearScreen_leavesScrollbackIntact()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="insertEmptyLineAtBottom_lastRowBecomesBlank()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="getPartAsString_returnsOnlyRequestedColumnRange()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="insertLine_newContentAppearsAtTargetRow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="getPartAsString_returnsOnlyRequestedColumnRange()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="insertLine_newContentAppearsAtTargetRow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="clearScreenAndRollBack_emptiesScrollback()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="newBuffer_cursorStartsAtOrigin()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
+  <testcase name="newBuffer_cursorStartsAtOrigin()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="clearScreenAndRollBack_blanksScreen()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="cursor_clampedAtRightEdge()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="styleFlag_removingAbsentFlagDoesNotThrow()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="overwriteLineAtRow_writesEachCharToCell()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="getLineAsString_returnsWrittenCharacters()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="newBuffer_hasCorrectDimensions()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="getLineAsString_returnsWrittenCharacters()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="newBuffer_hasCorrectDimensions()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="resize_resetsCursorToOrigin()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="overwriteLineAtRow_emptyStringClearsEntireLine()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
+  <testcase name="overwriteLineAtRow_emptyStringClearsEntireLine()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="styleFlags_multipleCanCoexist()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="resize_narrower_wrapsLongLines()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="resize_toSameDimensions_preservesContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="cursor_clampedAtTopEdge()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="resize_narrower_wrapsLongLines()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="resize_toSameDimensions_preservesContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="cursor_clampedAtTopEdge()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="overwriteLineAtRow_clearsTrailingCells()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="insertText_insertsAtCursorColumn()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
-  <testcase name="resize_preservesExistingScreenContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
-  <testcase name="newBuffer_allCellsInitialisedAndEmpty()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="resize_preservesExistingScreenContent()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
+  <testcase name="newBuffer_allCellsInitialisedAndEmpty()" classname="com.terminalbuffer.TerminalBufferTest" time="0.001"/>
   <testcase name="insertLine_scrollbackNeverExceedsMaxSize()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="styleFlag_canBeAddedAndRemoved()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>
   <testcase name="cursor_movesRightByAmount()" classname="com.terminalbuffer.TerminalBufferTest" time="0.0"/>

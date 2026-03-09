@@ -20290,3 +20290,115 @@ WARNING: Unmatched cancel notification for request id 6637
 2026.03.09 12:07:50 INFO  time: compiled terminal-buffer in 0.47s[0m
 Mar 09, 2026 12:08:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
 WARNING: Unmatched cancel notification for request id 6677
+Mar 09, 2026 12:16:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6684
+Mar 09, 2026 12:18:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6717
+Mar 09, 2026 12:18:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6719
+2026.03.09 12:18:02 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:18:02 WARN  javac: [options] system modules path not set in conjunction with -source 11[0m
+2026.03.09 12:18:02 INFO  time: compiled terminal-buffer in 0.49s[0m
+Mar 09, 2026 12:18:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6728
+Mar 09, 2026 12:19:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6732
+Mar 09, 2026 12:19:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6747
+2026.03.09 12:19:26 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:19:26 WARN  javac: [options] system modules path not set in conjunction with -source 11[0m
+2026.03.09 12:19:26 INFO  time: compiled terminal-buffer in 0.48s[0m
+Mar 09, 2026 12:19:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6765
+Mar 09, 2026 12:19:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6767
+Mar 09, 2026 12:19:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6768
+Mar 09, 2026 12:19:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6775
+Mar 09, 2026 12:19:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6781
+2026.03.09 12:19:34 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:19:34 WARN  javac: [options] system modules path not set in conjunction with -source 11[0m
+2026.03.09 12:19:34 INFO  time: compiled terminal-buffer in 0.47s[0m
+Mar 09, 2026 12:19:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6786
+Mar 09, 2026 12:19:39 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6799
+Mar 09, 2026 12:19:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6802
+2026.03.09 12:19:41 INFO  compiling terminal-buffer (1 java source)[0m
+Mar 09, 2026 12:19:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6807
+2026.03.09 12:19:41 WARN  javac: [options] system modules path not set in conjunction with -source 11[0m
+2026.03.09 12:19:41 INFO  time: compiled terminal-buffer in 0.48s[0m
+2026.03.09 12:19:43 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:19:43 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:19:43 INFO  BSP server:  error: method deleteLineAtRow(int) is already defined in class TerminalBuffer[0m
+2026.03.09 12:19:43 WARN  javac exited with exit code 1[0m
+2026.03.09 12:19:43 INFO  time: compiled terminal-buffer in 0.42s[0m
+2026.03.09 12:19:43 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:19:43 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:19:43 INFO  BSP server:  error: method deleteLineAtRow(int) is already defined in class TerminalBuffer[0m
+2026.03.09 12:19:43 WARN  javac exited with exit code 1[0m
+2026.03.09 12:19:43 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:19:43 INFO  time: compiled terminal-buffer in 0.41s[0m
+Mar 09, 2026 12:19:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6820
+Mar 09, 2026 12:19:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6833
+2026.03.09 12:19:46 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:19:46 WARN  javac: [options] system modules path not set in conjunction with -source 11[0m
+2026.03.09 12:19:46 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:19:46 INFO  time: compiled terminal-buffer in 0.49s[0m
+Mar 09, 2026 12:20:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6874
+2026.03.09 12:20:03 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:20:03 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:20:03 INFO  BSP server:  error: method deleteLineAtRow(int) is already defined in class TerminalBuffer[0m
+2026.03.09 12:20:03 WARN  javac exited with exit code 1[0m
+2026.03.09 12:20:03 INFO  time: compiled terminal-buffer in 0.44s[0m
+2026.03.09 12:20:03 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:20:03 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:20:03 INFO  BSP server:  error: method deleteLineAtRow(int) is already defined in class TerminalBuffer[0m
+2026.03.09 12:20:03 WARN  javac exited with exit code 1[0m
+2026.03.09 12:20:03 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+2026.03.09 12:20:03 INFO  time: compiled terminal-buffer in 0.44s[0m
+2026.03.09 12:20:05 WARN  Invalid text document uri received from build server: file:///home/arthurj/.local/share/scalacli/bloop/warning:%5Boptions%5D%20system%20modules%20path%20not%20set%20in%20conjunction%20with%20-source%2011%0A/home/arthurj/random/leetcode/terminal-buffer-java/src/main/java/com/terminalbuffer/TerminalBuffer.java[0m
+Mar 09, 2026 12:20:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6899
+2026.03.09 12:20:06 INFO  compiling terminal-buffer (1 java source)[0m
+2026.03.09 12:20:06 WARN  javac: [options] system modules path not set in conjunction with -source 11[0m
+2026.03.09 12:20:06 INFO  time: compiled terminal-buffer in 0.47s[0m
+Mar 09, 2026 12:21:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6921
+Mar 09, 2026 12:21:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6923
+Mar 09, 2026 12:21:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6936
+Mar 09, 2026 12:22:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6955
+Mar 09, 2026 12:22:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6957
+Mar 09, 2026 12:22:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6962
+Mar 09, 2026 12:22:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6965
+Mar 09, 2026 12:27:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6968
+Mar 09, 2026 12:29:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6973
+Mar 09, 2026 12:29:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6977
+Mar 09, 2026 12:29:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6983
+Mar 09, 2026 12:30:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6990
+Mar 09, 2026 12:31:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6993
+Mar 09, 2026 12:31:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6996
+Mar 09, 2026 12:31:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6997
+Mar 09, 2026 12:31:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6998
